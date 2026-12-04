@@ -1,6 +1,6 @@
 {
-  "appName": "Web App",
-  "packageName": "com.example.webapp",
+  "appName": "Canyik",
+  "packageName": "com.web2apk.canyikrb28",
   "orientation": "auto",
-  "permissions": ["internet", "network_state"]
+  "permissions": []
 }
